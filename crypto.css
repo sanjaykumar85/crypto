@@ -1,0 +1,202 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    font-family:"Poppins";
+    
+}
+
+#p p{
+    color:#626262;
+
+    
+}
+#digs{
+    background-image:url(Frame\ 5452\ \(1\).png);
+    min-height: 100vh;
+
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position:center;
+    
+}
+ .page1{
+    text-align: center;
+ }   
+.navbar a {
+    display: flex;
+    margin: 0px 10px;
+}
+.page1 h1 {
+    align-items: center;
+   
+}
+
+.plat {
+    color: rgb(67, 67, 248);
+
+}
+
+.page1 p {
+    text-align: center;
+    margin-top: 5%;
+}
+
+
+.box {
+    display:flex;
+    justify-content: center;
+    gap: 5px;
+    text-align: center;
+
+}
+
+.box input {
+    width: 35%;
+    align-items: center;
+    border-radius: 10px;
+    padding: 1%;
+    border: 1px solid;
+
+}
+
+.btn2 {
+    color: white;
+    border: 1px solid#FFFFFF;
+;
+    background-color: rgb(67, 67, 248);
+    width: 32%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.img1 {
+    justify-content: center;
+    margin-top: 10%;
+    display: block;
+}
+.img2{
+    display: flex;
+    justify-content:space-evenly;
+    background: #FFFFFF;
+    
+
+}
+
+.lo {
+
+  width: 100%; 
+}
+.viewbox{
+    border: 1px solid #D0DBFF;
+ border-right:1px solid  #D0DBFF;
+ background: #FFFFFF;
+   padding: 20px 0;
+   border-radius: 20px;
+}
+.view {
+    display: flex;
+    align-items: center;
+   
+}
+.viewb{
+    padding: 1%;
+    text-align: center;
+    border-right: 1px solid   #D0DBFF;
+}
+
+.ga{
+   
+    border: 1px solid #E3E3E3;
+    border-radius: 20px;
+    gap:16px;
+
+}
+#Products{
+    display: flex;
+}
+.page2 h1{
+
+
+
+
+}
+.page2 h4{
+    color: #D0DBFF;    
+
+}
+.page2 h1 {
+ margin-bottom: 5%;
+
+}
+.page2  h3{
+
+
+
+}
+.page3 h1{
+
+
+text-align: left;
+
+
+}
+.page3{
+    display: flex;
+    align-items: center;
+ 
+}
+.get{
+    display:block;
+  text-align: center;
+}
+.get h1{
+
+
+}
+.border h3{
+    
+
+
+}
+.bord{
+    border: 1px solid #D0DBFF ;
+    border-radius:20px ;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.page4{
+    display: flex;
+    text-align: center;
+}
+.what{
+    text-align: center;
+}
+.last{
+    border-bottom: 1px solid  #D0DBFF;
+}
+.la{
+    border-top: 1px solid  #D0DBFF;
+   margin-top: 10px; 
+}
+@media only screen and (max-width:800px){
+    .container h1{
+        text-align: center;
+    
+       }
+       .page3 p{
+        text-align: center;
+       }
+       .logofoot{
+        text-align: center;
+        
+       }
+}
+
+
+
+
+
+
+
+
+
